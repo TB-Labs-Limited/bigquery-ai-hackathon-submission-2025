@@ -2,11 +2,11 @@ BigQuery AI Hackathon 2025 - Survey Response
 
 1. Please tell us how many months of experience with BigQuery AI each team member has.
    - Team Member 1: 2 months
-   - Team Member 2: 84 months
+   - Team Member 2: 2 months
 
 2. Please tell us how many months of experience with Google Cloud each team member has.
    - Team Member 1: 12 months
-   - Team Member 2: 84 months
+   - Team Member 2: 66 months
 
 3. We'd love to hear from you and your experience in working with the technology during this hackathon, positive or negative. Please provide any feedback on your experience with BigQuery AI.
 
