@@ -1,0 +1,33 @@
+BigQuery AI Hackathon 2025 - Survey Response
+
+1. Please tell us how many months of experience with BigQuery AI each team member has.
+   - Team Member 1: 2 months
+   - Team Member 2: 84 months
+
+2. Please tell us how many months of experience with Google Cloud each team member has.
+   - Team Member 1: 12 months
+   - Team Member 2: 84 months
+
+3. We'd love to hear from you and your experience in working with the technology during this hackathon, positive or negative. Please provide any feedback on your experience with BigQuery AI.
+
+POSITIVE EXPERIENCES:
+- In general, documentation was very good and clear. 
+- AI.GENERATE_TABLE worked exceptionally well for extracting structured data from contract PDFs. The accuracy was impressive and required minimal prompt engineering.
+- ML.GENERATE_EMBEDDING with textembedding-gecko provided excellent semantic understanding for vendor name matching. It correctly identified "SafeGear Ltd", "SafeGear Limited", and "SafeGear Corp" as the same company.
+- ML.DISTANCE with COSINE similarity was intuitive to use and provided reliable similarity scores for vendor matching.
+- AI.GENERATE_TEXT produced professional, contextually appropriate business communications that were ready for production use.
+- The integration between different BigQuery AI functions was seamless - we could chain AI.GENERATE_TABLE → ML.GENERATE_EMBEDDING → ML.DISTANCE → AI.GENERATE_TEXT in a single workflow.
+- The BigQuery MCP was incredibly helpful during development, allowing us to quickly explore datasets and validate our AI function implementations through direct SQL execution.
+
+AREAS FOR IMPROVEMENT:
+- Honestly, the experience overall has been very positive.
+- For some reason Kaggle wouldn't let us connect our business Google Cloud account to a notebook and we repeatedly looped around, seemingly successfully connecting but not actually connecting. Not a major issue but would have been nice to be able to test with an additional account. We raised as a discussion topic in the competition, I can see other people are having a similar issue. 
+- Additional documentation is always welcome, particularly around connecting BigQuery to Kaggle, it took a bit of digging to find the legacy documentation explaining how to do this.
+- Would be great to have built-in documentation for BigQuery AI functions (syntax, examples, parameter details) accessible through the MCP, and additional metadata about query performance and cost estimation would be valuable for optimization.
+- Wasn't obvious where to get the connection id for AI.generate - default_cloudresource_connection - was not specified in the documentation. 
+- 2000 words minimum for the submission seemed a bit excessive.
+
+OVERALL ASSESSMENT:
+BigQuery AI significantly accelerated our development process and enabled sophisticated business logic that would be complex to implement manually. The combination of vector search and generative AI creates powerful solutions for enterprise data challenges. Despite some minor issues, the technology shows great promise for production use cases.
+
+The hackathon provided excellent hands-on experience with cutting-edge AI capabilities directly integrated into a data warehouse, which is a game-changer for enterprise data science workflows.

@@ -1,0 +1,278 @@
+# =============================================================================
+# BigQuery AI Hackathon 2025 - Kaggle Notebook Project
+# =============================================================================
+
+# =============================================================================
+# Jupyter Notebook & Kaggle Specific
+# =============================================================================
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Kaggle specific files
+kaggle.json
+.kaggle/
+
+# =============================================================================
+# Python
+# =============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =============================================================================
+# Virtual Environments
+# =============================================================================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+conda-meta/
+
+# =============================================================================
+# Data Files (Critical for Kaggle projects)
+# =============================================================================
+# Large datasets - use Kaggle datasets or external storage
+*.csv
+*.tsv
+*.json
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.mat
+*.xlsx
+*.xls
+
+# Image and media files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.tif
+*.svg
+*.mp4
+*.avi
+*.mov
+*.wav
+*.mp3
+
+# =============================================================================
+# BigQuery & Cloud
+# =============================================================================
+# Google Cloud credentials
+*.json
+!requirements.json
+!package.json
+!tsconfig.json
+!*.config.json
+
+# Service account keys
+service-account*.json
+*-key.json
+credentials.json
+
+# BigQuery temporary files
+*.bq
+.bigquery/
+
+# =============================================================================
+# AI/ML Models & Artifacts
+# =============================================================================
+# Model files
+*.model
+*.pkl
+*.joblib
+*.h5
+*.pb
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# TensorBoard logs
+logs/
+tensorboard_logs/
+runs/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Weights & Biases
+wandb/
+
+# =============================================================================
+# Testing & Coverage
+# =============================================================================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# =============================================================================
+# IDE & Editor
+# =============================================================================
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+
+# Jupyter Lab
+.jupyter/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# =============================================================================
+# System Files
+# =============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =============================================================================
+# Logs & Temporary Files
+# =============================================================================
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# =============================================================================
+# Package Managers
+# =============================================================================
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# conda
+.conda/
+
+# poetry
+poetry.lock
+
+# pipenv
+Pipfile.lock
+
+# =============================================================================
+# Documentation Build
+# =============================================================================
+docs/_build/
+site/
+
+# =============================================================================
+# Cursor AI Editor
+# =============================================================================
+.cursor/
+.cursorignore
+.cursorindexingignore
+
+# =============================================================================
+# Project Specific
+# =============================================================================
+# Local configuration
+config.local.py
+settings.local.py
+.env.local
+
+# Output directories
+output/
+results/
+submissions/
+models/
+checkpoints/
+
+# Temporary processing files
+temp/
+tmp/
+cache/
